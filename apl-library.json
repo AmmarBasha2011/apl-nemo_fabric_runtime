@@ -1,20 +1,20 @@
 {
-  "name": "nemo_fabric_runtime",
-  "package": "nemo-fabric-runtime",
-  "version": "1.0.0",
-  "title": "مكتبة nemo_fabric_runtime — مكتبة nemo_fabric للغة APL للغة APL",
-  "description": "مكتبة nemo_fabric للغة APL. كلمات عربية للغة APL تلف حزمة nemo_fabric.",
-  "entry": "nemo_fabric_runtime_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nemo-fabric-runtime"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nemo_fabric_runtime"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nemo_fabric_runtime"
+ "name": "nemo_fabric_runtime",
+ "package": "nemo-fabric-runtime",
+ "version": "1.0.0",
+ "title": "مكتبة nemo_fabric_runtime للغة APL",
+ "description": "مكتبة nemo_fabric للغة APL. كلمات عربية للغة APL تلف حزمة nemo_fabric.",
+ "entry": "nemo_fabric_runtime_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nemo-fabric-runtime"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nemo_fabric_runtime"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nemo_fabric_runtime"
 }
